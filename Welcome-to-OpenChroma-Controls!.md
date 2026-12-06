@@ -15,6 +15,7 @@ Automatic App & Game Profiles: Create custom color setups for specific games or 
 Pre-Login Lighting: Light up your keyboard and mouse in your favorite colors as soon as your computer boots up—before you even type your password.
 
 Side-Button Mapping: Rebind the extra thumb buttons on MMO mice (like the Razer Naga Trinity) to handy keyboard shortcuts or macros.
+
 <img width="600"  alt="Customize" src="https://github.com/user-attachments/assets/2661c3b7-92f0-4bff-9c5e-c4403914fff9" />
 <img width="600"  alt="Performance" src="https://github.com/user-attachments/assets/2e77fc13-ffa0-42bf-8871-a6e6ef536cf0" />
 <img width="600"  alt="Lighting" src="https://github.com/user-attachments/assets/bad5aa47-eec5-48ee-92b1-8a882a99f579" />
